@@ -1,10 +1,10 @@
-# \Analytics \& Business Intelligence
+# Analytics \& Business Intelligence
 This repository showcases practice projects in data analytics, business intelligence, data visualisation, and reporting.
 The work demonstrates how data can be analysed, transformed and presented to generate insights and support informed decisions.
 
 # 
 
-# \Project Areas
+# Project Areas
 1\. Maple Analytics
 2\. Risk Analytics
 3\. Data Visualisation
@@ -12,7 +12,7 @@ The work demonstrates how data can be analysed, transformed and presented to gen
 
 # 
 
-# \Technical Skills
+# Technical Skills
 \- Python
 \- JavaScript
 \- Data Analysis \& Visualization
