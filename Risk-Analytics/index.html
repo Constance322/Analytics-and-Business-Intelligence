@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Humanitarian Risk Monitoring Dashboard</title>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <script src="https://unpkg.com/react@17/umd/react.development.js"></script>
+    <script src="https://unpkg.com/react-dom@17/umd/react-dom.development.js"></script>
+    
+    <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+    
+    <style>
+        /* Using a common, clean font for consistency */
+        body { font-family: 'Inter', sans-serif; }
+    </style>
+</head>
+<body class="bg-gray-50">
+    <div id="root"></div>
+
+    <script type="text/babel" data-type="module" src="./App.jsx"></script>
+    
+    <script type="text/babel">
+        // RENDER using the stable React 17 API: ReactDOM.render
+        // 'App' is now available in the global scope because the JSX file exports it.
+        const container = document.getElementById('root');
+        
+        // This relies on Babel successfully processing App.jsx and making the App component available globally.
+        // It's a simplification for a standalone environment without a bundler.
+        // In a real project, you would import and render App.
+        // For this setup, we'll rely on the script loading order.
+        
+        // A temporary App component is defined here to ensure the rendering works if App.jsx hasn't loaded immediately,
+        // but the core logic is in App.jsx.
+        // In a standard React development flow, you would use: ReactDOM.render(<App />, container);
+        // Since we are using separate files with Babel in the browser, we'll try to ensure App is available:
+
+        // A trick to wait for App to be globally available from the external script
+        function renderApp() {
+            if (typeof App !== 'undefined' && typeof ReactDOM !== 'undefined') {
+                ReactDOM.render(<App />, container);
+            } else {
+                setTimeout(renderApp, 50); // Retry after 50ms
+            }
+        }
+        renderApp();
+    </script>
+</body>
+</html>

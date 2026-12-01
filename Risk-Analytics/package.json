@@ -1,0 +1,18 @@
+{
+  "name": "riskmap_dashboard",
+  "version": "1.0.0",
+  "description": "Humanitarian Risk Monitoring Dashboard",
+  "main": "index.html", 
+  "scripts": {
+    "start": "http-server -c-1" 
+  },
+  "keywords": [
+    "react",
+    "tailwind"
+  ],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "http-server": "^14.1.1"
+  }
+}
